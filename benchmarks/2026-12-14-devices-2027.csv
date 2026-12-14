@@ -1,0 +1,28 @@
+slug,maker,name,kind,price_usd,price_text,lasers,leds,wavelength_nm,fda_510k,fda_decided,read_on,source_url,compare_url
+kiierr-148-pro,Kiierr,Kiierr 148 Pro Laser Cap,cap,799,$799,148,0,650,K181878,2018-09-05,2026-12-11,https://kiierr.com/products/148,https://hairlosscompare.com/devices
+kiierr-272-premier,Kiierr,Kiierr 272 Premier Laser Cap,cap,999,$999,272,0,650,K181878,2018-09-05,2026-12-11,https://kiierr.com/products/272,https://hairlosscompare.com/devices
+kiierr-272-dualwave,Kiierr,Kiierr 272 DualWave Laser Cap,cap,1299,"$1,299",272,0,"650 and 808 nm (its page: ""232 lasers at 650nm + 20 NIR lasers at 808nm"")",,,2026-12-11,https://kiierr.com/products/272-dualwave,https://hairlosscompare.com/devices
+kiierr-272-md-elite-xl,Kiierr,Kiierr 272 MD Elite Laser Cap (XL),cap,1599,"$1,599",272,0,650,,,2026-12-11,https://kiierr.com/products/272-elite,https://hairlosscompare.com/devices
+kiierr-302-ultra-flex,Kiierr,Kiierr 302 Ultra Flex Laser Cap,cap,1599,"$1,599",302,0,650,,,2026-12-11,https://kiierr.com/products/302,https://hairlosscompare.com/devices
+kiierr-312-dualwave,Kiierr,Kiierr 312 DualWave Laser Cap,cap,1999,"$1,999",312,0,"650 and 808 nm (272 at 650 nm, 40 at 808 nm)",,,2026-12-11,https://kiierr.com/products/312,https://hairlosscompare.com/devices
+irestore-essential,iRESTORE,iRESTORE Essential,helmet,499,$499,51,69,655,,,2026-12-09,https://www.irestorelaser.com/products/laser-hair-growth-system-essential,https://hairlosscompare.com/devices
+irestore-professional,iRESTORE,iRESTORE Professional,helmet,799,$799,82,200,655,K183417,2019-05-17,2026-12-09,https://www.irestorelaser.com/products/laser-hair-growth-system-professional,https://hairlosscompare.com/devices
+irestore-elite,iRESTORE,iRESTORE Elite,helmet,1799,"$1,799",300,200,"625, 655 and 680",K222081,2022-10-13,2026-12-09,https://www.irestorelaser.com/products/laser-hair-growth-system-elite,https://hairlosscompare.com/devices
+capillus-pro,Capillus,Capillus PRO,cap,998,$998,272,0,650,K163170,2017-01-31,2026-12-09,https://www.capillus.com/products/capillus-pro,https://hairlosscompare.com/devices
+capillus-spectrum,Capillus,Capillus Spectrum,cap,1599,"$1,599",312,0,650 and 808,,,2026-12-08,https://www.capillus.com/products/capillus-spectrum,https://hairlosscompare.com/devices
+capillus-trispectrum,Capillus,Capillus TriSpectrum,cap,2799,"$2,799",312,0,"650, 780 and 808 nm (272, 20 and 20 lasers)",,,2026-12-08,https://www.capillus.com/products/capillus-trispectrum,https://hairlosscompare.com/devices
+capillus-hairband,Capillus,Capillus HairBand,headband,499,$499,82,0,,,,2026-12-08,https://www.capillus.com/products/red-light-therapy-headband-for-women,https://hairlosscompare.com/devices
+hairmax-lumina-272,HairMax,HairMax Lumina 272 Laser Helmet,helmet,1999,"$1,999",272,0,,,,2026-12-08,https://hairmax.com/products/lumina-272-laser-hair-growth-device,https://hairlosscompare.com/devices
+hairmax-powerflex-272,HairMax,HairMax PowerFlex 272 Laser Cap,cap,1799,"$1,799",272,0,,K180885,2018-06-20,2026-12-11,https://hairmax.com/products/powerflex-272-laser-cap,https://hairlosscompare.com/devices
+hairmax-laserband-82,HairMax,HairMax LaserBand 82 ComfortFlex,headband,849,$849,82,0,,,,2026-12-11,https://hairmax.com/products/laserband-82-comfortflex,https://hairlosscompare.com/devices
+hairmax-laserband-41,HairMax,HairMax LaserBand 41 ComfortFlex,headband,649,$649,41,0,,,,2026-12-11,https://hairmax.com/products/laserband-41,https://hairlosscompare.com/devices
+hairmax-actonis-18,HairMax,HairMax Actonis 18 Dual Action LaserComb,comb,499,$499,18,0,,,,2026-12-11,https://hairmax.com/products/actonis-18-dual-action-lasercomb,https://hairlosscompare.com/devices
+hairmax-ultima-12,HairMax,HairMax Ultima 12 Classic LaserComb,comb,299,$299,12,0,,,,2026-12-08,https://hairmax.com/products/ultima-12-classic-lasercomb,https://hairlosscompare.com/devices
+illumiflow-272,illumiflow,illumiflow 272,cap,899,$899,272,0,650,,,2026-12-11,https://www.illumiflow.com/,https://hairlosscompare.com/devices
+illumiflow-272-dualwave,illumiflow,illumiflow 272 DualWave,cap,1199,"$1,199",272,0,650 and 808,,,2026-12-11,https://www.illumiflow.com/,https://hairlosscompare.com/devices
+illumiflow-302,illumiflow,illumiflow 302,cap,1399,"$1,399",302,0,650,,,2026-12-11,https://www.illumiflow.com/,https://hairlosscompare.com/devices
+theradome-evo-lh40,Theradome,Theradome EVO LH40,helmet,695,$695,40,0,680,K161046,2016-05-12,2026-12-02,https://www.theradome.com/products/theradome-evo-lh40,https://hairlosscompare.com/devices
+theradome-pro-lh80,Theradome,Theradome PRO LH80,helmet,995,$995,80,0,680,K171775,2018-01-09,2026-12-02,https://www.theradome.com/products/theradome-pro-lh80,https://hairlosscompare.com/devices
+hairstem-laser-cap,Advanced Trichology,HairStem Laser Cap (LC Elite),cap,895,$895.00,80,0,650,K150613,2015-07-22,2026-12-07,https://www.advancedtrichology.com/products/lc-elite-laser-cap-80-diode-fda-cleared,https://hairlosscompare.com/devices
+irestore-scalpstim-roller,iRESTORE,iRESTORE ScalpStim Derma Roller,microneedling,49,$49,,,,,,2026-12-01,https://www.irestorelaser.com/products/scalpstim-derma-roller,https://hairlosscompare.com/devices
+capillus-derma-roller,Capillus,Capillus Derma Roller,microneedling,49.99,$49.99,,,,,,2026-12-07,https://www.capillus.com/products/capillus-derma-roller,https://hairlosscompare.com/devices
